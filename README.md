@@ -98,14 +98,8 @@ Editorial-style e-commerce for premium footwear
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=naseem-shah92&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=naseem-shah92&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=naseem-shah92&theme=tokyonight&hide_border=true" />
 </p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=naseem-shah92&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
 ---
 
 ### 📫 Let's Connect
